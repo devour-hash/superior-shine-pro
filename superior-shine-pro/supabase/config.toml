@@ -1,0 +1,4 @@
+project_id = "superior-shine-pro"
+
+[functions.submit-quote]
+verify_jwt = false

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#062238" />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="description" content="Owner sign-in for Superior Shine Pro quote request history." />
+  <title>Owner Quote Request History | Superior Shine Pro</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <script src="/site-config.js"></script>
+  <script src="/assets/admin.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="header-in">
+        <a class="brand" href="/" aria-label="Superior Shine Pro home">
+          <img class="brand-logo" src="/assets/logo.png" alt="Superior Shine Pro logo" width="54" height="54" />
+          <span>
+            <span class="brand-name">Superior <span>Shine</span> Pro</span>
+            <span class="brand-sub" style="display:block;">Owner portal</span>
+          </span>
+        </a>
+        <a class="btn btn-aqua" href="/">Back to website</a>
+      </div>
+    </div>
+  </header>
+  <main class="admin-shell">
+    <section class="admin-panel" aria-labelledby="adminTitle">
+      <h1 class="admin-title" id="adminTitle">Quote Request History</h1>
+      <p class="admin-copy">Sign in with the owner account to view requests and update their status.</p>
+      <form class="admin-login" id="ownerLogin">
+        <div>
+          <label for="ownerEmail">Owner email</label>
+          <input id="ownerEmail" name="email" type="email" autocomplete="username" required />
+        </div>
+        <div>
+          <label for="ownerPassword">Password</label>
+          <input id="ownerPassword" name="password" type="password" autocomplete="current-password" required />
+        </div>
+        <button class="btn btn-aqua" type="submit">Sign in</button>
+      </form>
+      <p class="admin-message" id="adminMessage" role="status" aria-live="polite"></p>
+      <div id="ownerApp" hidden>
+        <div class="admin-toolbar">
+          <p class="admin-copy" id="requestCount">Requests</p>
+          <div>
+            <button class="btn btn-navy" id="loadMore" type="button" hidden>Load older requests</button>
+            <button class="btn btn-navy" id="ownerLogout" type="button">Sign out</button>
+          </div>
+        </div>
+        <div class="request-list" id="requestList"></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p class="foot-note">© <span id="copyrightYear"></span> Superior Shine Pro LLC · Owner portal</p>
+    </div>
+  </footer>
+</body>
+</html>
